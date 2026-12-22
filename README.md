@@ -67,3 +67,7 @@ No individual team member's implementation contribution is asserted.
 - RFC 3849 (IPv6 documentation prefix).
 
 Keep this server local. It is intentionally not exposed as a public resolver.
+
+## Official SOXTA GROUPS website
+
+Explore our engineering portfolio and services at [SOXTA Groups Insider](https://soxta-groups-insider.web.app/).
