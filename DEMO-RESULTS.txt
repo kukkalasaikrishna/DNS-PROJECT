@@ -1,0 +1,13 @@
+SOXTA GROUPS DNS | UDP + TCP 127.0.0.1:18535 | Zone: soxta.test
+SOXTA GROUPS | UDP
+Status: NOERROR
+www.soxta.test.  60  IN  A  192.0.2.11
+SOXTA GROUPS | TCP
+Status: NOERROR
+insider.soxta.test.  60  IN  AAAA  2001:db8::12
+SOXTA GROUPS | UDP
+Status: NXDOMAIN
+No address records returned.
+SOXTA GROUPS | UDP
+Status: REFUSED
+No address records returned.

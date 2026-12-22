@@ -1,0 +1,17 @@
+test_actual_udp_tcp (test_dns.NetworkTests.test_actual_udp_tcp) ... ok
+test_bad_pointer (test_dns.ProtocolTests.test_bad_pointer) ... ok
+test_case_insensitive (test_dns.ProtocolTests.test_case_insensitive) ... ok
+test_edns_opt (test_dns.ProtocolTests.test_edns_opt) ... ok
+test_ipv4 (test_dns.ProtocolTests.test_ipv4) ... ok
+test_ipv6 (test_dns.ProtocolTests.test_ipv6) ... ok
+test_nodata (test_dns.ProtocolTests.test_nodata) ... ok
+test_nxdomain (test_dns.ProtocolTests.test_nxdomain) ... ok
+test_outside_zone (test_dns.ProtocolTests.test_outside_zone) ... ok
+test_random_malformed_packets (test_dns.ProtocolTests.test_random_malformed_packets) ... ok
+test_short_packet (test_dns.ProtocolTests.test_short_packet) ... ok
+test_udp_truncation_tcp_full (test_dns.ProtocolTests.test_udp_truncation_tcp_full) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.522s
+
+OK

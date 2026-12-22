@@ -1,0 +1,10 @@
+{
+  "zone": "soxta.test",
+  "ttl": 60,
+  "records": {
+    "soxta.test": {"A": ["192.0.2.10"], "AAAA": ["2001:db8::10"]},
+    "www.soxta.test": {"A": ["192.0.2.11"]},
+    "insider.soxta.test": {"A": ["192.0.2.12"], "AAAA": ["2001:db8::12"]},
+    "driplogic.soxta.test": {"A": ["192.0.2.13"]}
+  }
+}
